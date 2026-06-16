@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>PLC Simulation</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 16px; background: #87CEFA; color: #03333f; }
+    .plc { display:inline-block; width:160px; padding:8px; margin:8px; border-radius:6px; background: rgba(255,255,255,0.95); box-shadow:0 1px 3px rgba(0,0,0,0.1); border:1px solid rgba(0,0,0,0.05);} 
+    .plc .id { font-weight:600; margin-bottom:6px; }
+    .connections { margin-top:16px; }
+    .line { height:2px; background:#ccc; margin:6px 0; }
+  </style>
+</head>
+<body>
+  <h1>PLC Simulation</h1>
+  <p>Live simulated data stream from multiple PLCs (SSE).</p>
+  <div id="plcs"></div>
+  <div class="connections">
+    <h3>Simulated Connections</h3>
+    <div class="line"></div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
